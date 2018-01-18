@@ -1,2 +1,3 @@
 Welcome to the sandp500 wiki!
-it is Fri 12 of Jan 2018 tomorrow I will add the sql tables and insert files. Going to sign off for the night. Buenos Noches 
+it is Fri 12 of Jan 2018 tomorrow I will add the sql tables and insert files. Going to sign off for the night. Buenos Noches
+Hello Wed 17 2018 I have 400 popular stocks of the S&P 500 in Mysql database. It was a long process of downloading each file for 8 years of daily OHLC , volume, and date. The data base with hashfile.txt is at sftp netuser@hawksresearch.com. I made the hashfile when I put file on site. If you find database useful please donate to my site.  
